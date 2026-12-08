@@ -33,7 +33,8 @@ HTML5, CSS3 (Flexbox), JavaScript, Bootstrap Icons, Reveal.js, Git, GitHub Pages
 ## Credits
 
 - Photos and biography texts: © Isabella Finholdt, from
-  [isabellafinholdt.com.br](https://www.isabellafinholdt.com.br). [MILENA: confirm Isabella's permission]
+  [isabellafinholdt.com.br](https://www.isabellafinholdt.com.br), used with Isabella Finholdt's permission.
+  Texts are copied exactly as they appear on her site.
 - Icons: [Bootstrap Icons](https://icons.getbootstrap.com/) v1.11.3, MIT licence, loaded from jsDelivr.
 - Presentation framework: [Reveal.js](https://revealjs.com/) v5.1.0, MIT licence, loaded from jsDelivr.
 
