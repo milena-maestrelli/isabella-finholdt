@@ -118,9 +118,12 @@ nav a:hover {
   align-items: center;
 }
 
-.about img,
+.about img {
+  width: 40%;                      /* the photo takes 40% of the width */
+}
+
 .about div {
-  flex: 1;                         /* both take half of the width */
+  flex: 1;                         /* the text takes the rest */
 }
 
 /* ---------- 7. Gallery (photo grid with Flexbox) ---------- */
@@ -131,7 +134,8 @@ nav a:hover {
 }
 
 .gallery img {
-  flex: 1 1 300px;                 /* grow, shrink, minimum ~300px */
+  width: 300px;                    /* each photo starts at 300px... */
+  flex-grow: 1;                    /* ...and grows to fill the line */
   height: 300px;
   object-fit: cover;               /* crop the photo instead of stretching it */
 }
@@ -192,6 +196,10 @@ footer {
   .about,
   .contact {
     flex-direction: column;        /* boxes one under the other */
+  }
+
+  .about img {
+    width: 100%;                   /* photo uses the full width */
   }
 
   .site-header {
