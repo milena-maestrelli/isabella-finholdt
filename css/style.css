@@ -1,0 +1,205 @@
+/* ==========================================================
+   style.css - all the styles of the site
+   Layout is made with Flexbox. One media query at the end
+   adapts the page to small screens (mobile).
+   ========================================================== */
+
+/* ---------- 1. Variables (colours used everywhere) ---------- */
+:root {
+  --background: #f7eef0;   /* soft pink, like the original site */
+  --text: #222222;         /* almost black */
+  --accent: #8c2f4a;       /* dark rose for links and buttons */
+  --white: #ffffff;
+}
+
+/* ---------- 2. Base: whole page ---------- */
+* {
+  box-sizing: border-box;  /* width includes padding and border */
+}
+
+body {
+  margin: 0;
+  font-family: Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--background);
+}
+
+h1, h2 {
+  font-weight: normal;
+  letter-spacing: 0.2em;   /* wide letters, like the original logo */
+  text-transform: uppercase;
+}
+
+a {
+  color: var(--accent);
+}
+
+img {
+  max-width: 100%;         /* images never overflow their box */
+  display: block;
+}
+
+section {
+  max-width: 1100px;       /* content does not get too wide */
+  margin: 0 auto;          /* centred */
+  padding: 3rem 1.5rem;
+}
+
+/* ---------- 3. Header and menu (Flexbox) ---------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;  /* logo left, menu right */
+  align-items: center;
+  flex-wrap: wrap;                 /* menu goes below on small screens */
+  padding: 1rem 1.5rem;
+  background: var(--white);
+  position: sticky;                /* header stays visible on scroll */
+  top: 0;
+}
+
+.logo {
+  font-size: 1.3rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text);
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* ---------- 4. Hero (big title with background photo) ---------- */
+.hero {
+  max-width: none;                 /* full width */
+  min-height: 70vh;                /* 70% of the screen height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+  /* dark layer on top of the photo so the text is readable */
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url("../images/project-2.jpg") center / cover;
+}
+
+/* ---------- 5. Buttons ---------- */
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  background: var(--accent);
+  color: var(--white);
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  opacity: 0.8;
+}
+
+/* ---------- 6. About (photo and text side by side) ---------- */
+.about {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about img,
+.about div {
+  flex: 1;                         /* both take half of the width */
+}
+
+/* ---------- 7. Gallery (photo grid with Flexbox) ---------- */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;                 /* photos go to the next line */
+  gap: 1rem;
+}
+
+.gallery img {
+  flex: 1 1 300px;                 /* grow, shrink, minimum ~300px */
+  height: 300px;
+  object-fit: cover;               /* crop the photo instead of stretching it */
+}
+
+/* ---------- 8. Lists with icons (awards, contacts) ---------- */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  margin-bottom: 0.7rem;
+}
+
+.list i {
+  color: var(--accent);
+  margin-right: 0.5rem;
+}
+
+/* ---------- 9. Contact: links and form side by side ---------- */
+.contact {
+  display: flex;
+  gap: 2rem;
+}
+
+.contact ul,
+.contact form {
+  flex: 1;
+}
+
+form {
+  display: flex;
+  flex-direction: column;          /* one field under the other */
+}
+
+input,
+textarea {
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #cccccc;
+  font: inherit;
+}
+
+#form-message {
+  font-weight: bold;
+}
+
+/* ---------- 10. Footer ---------- */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.85rem;
+  background: var(--white);
+}
+
+/* ---------- 11. Responsive: screens up to 700px wide ---------- */
+@media (max-width: 700px) {
+  .about,
+  .contact {
+    flex-direction: column;        /* boxes one under the other */
+  }
+
+  .site-header {
+    justify-content: center;
+  }
+
+  nav {
+    margin-top: 0.5rem;
+    gap: 1rem;
+  }
+}
