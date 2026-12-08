@@ -148,17 +148,27 @@ nav a:hover {
   object-fit: cover;               /* crop the photo instead of stretching it */
 }
 
-/* Project title: hidden, shown when the mouse is over the photo */
+/* Project title and text: hidden, shown when the mouse is over the photo */
 .gallery figcaption {
-  position: absolute;              /* on top of the photo, at the bottom */
+  position: absolute;              /* on top of the photo... */
+  top: 0;                          /* ...covering all of it */
   bottom: 0;
   left: 0;
   right: 0;
-  padding: 0.8rem;
-  background: rgba(0, 0, 0, 0.6);  /* dark band so the text is readable */
-  color: var(--white);
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.85);  /* pale white layer, like the original site */
+  color: var(--black);
+  font-size: 0.85rem;
+  overflow-y: auto;                /* long texts can scroll */
   opacity: 0;                      /* invisible at first */
   transition: opacity 0.3s;        /* fades in smoothly */
+}
+
+.gallery figcaption h3 {
+  margin: 0 0 0.5rem;
+  font-family: "Oswald", sans-serif;
+  font-weight: normal;
+  font-size: 1.2rem;
 }
 
 .gallery figure:hover figcaption {
@@ -259,8 +269,18 @@ footer {
     width: 100%;                   /* photo uses the full width */
   }
 
+  /* phones have no mouse: the text goes under the photo, always visible */
+  .gallery figure {
+    height: auto;
+  }
+
+  .gallery img {
+    height: 250px;
+  }
+
   .gallery figcaption {
-    opacity: 1;                    /* phones have no mouse: always show titles */
+    position: static;
+    opacity: 1;
   }
 
   .site-header {
