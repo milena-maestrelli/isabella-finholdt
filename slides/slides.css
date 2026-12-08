@@ -1,9 +1,10 @@
-/* slides.css - small changes to the Reveal.js "white" theme */
+/* slides.css - small changes to the Reveal.js "black" theme */
 
-/* Same colours as the web site */
+/* Same colours and title font as the web site */
 :root {
-  --r-background-color: #f7eef0;
-  --r-link-color: #8c2f4a;
+  --r-background-color: #111111;
+  --r-link-color: #d62828;
+  --r-heading-font: "Oswald", sans-serif;
   --r-heading-letter-spacing: 0.1em;
 }
 
@@ -12,7 +13,7 @@
   font-size: 0.8em;
 }
 
-/* Icons in the accent colour */
+/* Icons in red */
 .reveal .bi {
-  color: #8c2f4a;
+  color: #d62828;
 }
