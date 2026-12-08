@@ -20,7 +20,7 @@ The presentation needs a web server, because Reveal.js loads `slides.md`: use th
 
 | File / folder      | What it does                                              |
 |--------------------|-----------------------------------------------------------|
-| `index.html`       | The web site: one page with About, Projects, Awards, Contact |
+| `index.html`       | The web site: one page with About, Clients, Projects, Awards, Contact |
 | `css/style.css`    | All the styles; layout with Flexbox, responsive media query |
 | `js/script.js`     | Checks the contact form and opens the e-mail app          |
 | `images/`          | Photos by Isabella Finholdt; `images/clients/` = client logos |
@@ -38,6 +38,7 @@ HTML5, CSS3 (Flexbox), JavaScript, Bootstrap Icons, Reveal.js, Git, GitHub Pages
 - Client logos: [Wikimedia Commons](https://commons.wikimedia.org/), public domain, except the
   [taz logo](https://commons.wikimedia.org/wiki/File:Taz_Logo.svg) (CC BY-SA 4.0, vector by Universalamateur).
   Logos are trademarks of their owners. Clients with no logo found are listed by name.
+- Font: [Oswald](https://fonts.google.com/specimen/Oswald) from Google Fonts, SIL Open Font License.
 - Icons: [Bootstrap Icons](https://icons.getbootstrap.com/) v1.11.3, MIT licence, loaded from jsDelivr.
 - Presentation framework: [Reveal.js](https://revealjs.com/) v5.1.0, MIT licence, loaded from jsDelivr.
 
