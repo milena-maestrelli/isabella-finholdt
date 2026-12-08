@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Technical presentation. The slide text is in slides.md (Markdown).
+     Reveal.js reads that file and turns it into HTML slides. -->
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isabella Finholdt web site | Presentation</title>
+
+  <!-- Reveal.js styles and theme (external, credited in README) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Our small changes to the theme -->
+  <link rel="stylesheet" href="slides.css">
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <!-- This section loads all slides from slides.md (a line with three dashes starts a new slide) -->
+      <section data-markdown="slides.md" data-separator="^---$"></section>
+    </div>
+  </div>
+
+  <!-- Reveal.js and its Markdown plugin -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/markdown/markdown.js"></script>
+  <!-- Start the presentation -->
+  <script src="slides.js"></script>
+</body>
+
+</html>

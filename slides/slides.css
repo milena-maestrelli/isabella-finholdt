@@ -1,0 +1,18 @@
+/* slides.css - small changes to the Reveal.js "white" theme */
+
+/* Same colours as the web site */
+:root {
+  --r-background-color: #f7eef0;
+  --r-link-color: #8c2f4a;
+  --r-heading-letter-spacing: 0.1em;
+}
+
+/* Smaller text so lists fit on the slide */
+.reveal ul {
+  font-size: 0.8em;
+}
+
+/* Icons in the accent colour */
+.reveal .bi {
+  color: #8c2f4a;
+}
