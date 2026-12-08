@@ -23,7 +23,7 @@ The presentation needs a web server, because Reveal.js loads `slides.md`: use th
 | `index.html`       | The web site: one page with About, Projects, Awards, Contact |
 | `css/style.css`    | All the styles; layout with Flexbox, responsive media query |
 | `js/script.js`     | Checks the contact form and opens the e-mail app          |
-| `images/`          | Photos by Isabella Finholdt                               |
+| `images/`          | Photos by Isabella Finholdt; `images/clients/` = client logos |
 | `slides/`          | Technical presentation (Markdown + Reveal.js)             |
 
 ## Technologies
@@ -35,6 +35,9 @@ HTML5, CSS3 (Flexbox), JavaScript, Bootstrap Icons, Reveal.js, Git, GitHub Pages
 - Photos and biography texts: © Isabella Finholdt, from
   [isabellafinholdt.com.br](https://www.isabellafinholdt.com.br), used with Isabella Finholdt's permission.
   Texts are copied exactly as they appear on her site.
+- Client logos: [Wikimedia Commons](https://commons.wikimedia.org/), public domain, except the
+  [taz logo](https://commons.wikimedia.org/wiki/File:Taz_Logo.svg) (CC BY-SA 4.0, vector by Universalamateur).
+  Logos are trademarks of their owners. Clients with no logo found are listed by name.
 - Icons: [Bootstrap Icons](https://icons.getbootstrap.com/) v1.11.3, MIT licence, loaded from jsDelivr.
 - Presentation framework: [Reveal.js](https://revealjs.com/) v5.1.0, MIT licence, loaded from jsDelivr.
 
