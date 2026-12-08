@@ -4,12 +4,11 @@
    adapts the page to small screens (mobile).
    ========================================================== */
 
-/* ---------- 1. Variables (colours used everywhere) ---------- */
+/* ---------- 1. Variables: the 3 colours of the site ---------- */
 :root {
-  --background: #f7eef0;   /* soft pink, like the original site */
-  --text: #222222;         /* almost black */
-  --accent: #8c2f4a;       /* dark rose for links and buttons */
-  --white: #ffffff;
+  --black: #111111;        /* main colour: backgrounds */
+  --white: #ffffff;        /* secondary colour: text */
+  --red: #d62828;          /* third colour: details, links, buttons */
 }
 
 /* ---------- 2. Base: whole page ---------- */
@@ -21,18 +20,19 @@ body {
   margin: 0;
   font-family: Helvetica, Arial, sans-serif;
   line-height: 1.6;
-  color: var(--text);
-  background: var(--background);
+  color: var(--white);
+  background: var(--black);
 }
 
-h1, h2 {
+h1, h2, .logo {
+  font-family: "Oswald", sans-serif;   /* condensed font, like a newspaper title */
   font-weight: normal;
   letter-spacing: 0.2em;   /* wide letters, like the original logo */
   text-transform: uppercase;
 }
 
 a {
-  color: var(--accent);
+  color: var(--red);
 }
 
 img {
@@ -53,7 +53,8 @@ section {
   align-items: center;
   flex-wrap: wrap;                 /* menu goes below on small screens */
   padding: 1rem 1.5rem;
-  background: var(--white);
+  background: var(--black);
+  border-bottom: 2px solid var(--red);   /* thin red line under the menu */
   position: sticky;                /* header stays visible on scroll */
   top: 0;
 }
@@ -63,7 +64,7 @@ section {
   letter-spacing: 0.3em;
   text-transform: uppercase;
   text-decoration: none;
-  color: var(--text);
+  color: var(--white);
 }
 
 nav {
@@ -73,11 +74,11 @@ nav {
 
 nav a {
   text-decoration: none;
-  color: var(--text);
+  color: var(--white);
 }
 
 nav a:hover {
-  color: var(--accent);
+  color: var(--red);
 }
 
 /* ---------- 4. Hero (big title with background photo) ---------- */
@@ -100,7 +101,7 @@ nav a:hover {
   display: inline-block;
   padding: 0.7rem 1.5rem;
   border: none;
-  background: var(--accent);
+  background: var(--red);
   color: var(--white);
   font-size: 1rem;
   text-decoration: none;
@@ -165,6 +166,11 @@ nav a:hover {
 }
 
 /* ---------- 7b. Clients (logos side by side with Flexbox) ---------- */
+#clients {
+  background: var(--white);        /* white band: the logos are dark */
+  color: var(--black);
+}
+
 .clients {
   display: flex;
   flex-wrap: wrap;                 /* logos go to a second row if needed */
@@ -202,7 +208,7 @@ nav a:hover {
 }
 
 .list i {
-  color: var(--accent);
+  color: var(--red);
   margin-right: 0.5rem;
 }
 
@@ -239,7 +245,7 @@ footer {
   text-align: center;
   padding: 2rem 1rem;
   font-size: 0.85rem;
-  background: var(--white);
+  border-top: 2px solid var(--red);
 }
 
 /* ---------- 11. Responsive: screens up to 700px wide ---------- */
