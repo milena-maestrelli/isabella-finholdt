@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- Model web site for photojournalist Isabella Finholdt.
+     Web Communication exam project (UniMi, COM). -->
+<html lang="en">
+
+<head>
+  <!-- Character set and responsive viewport (needed for mobile) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Isabella Finholdt, freelance photographer and photojournalist based in São Paulo, Brazil.">
+  <title>Isabella Finholdt | Photojournalist</title>
+
+  <!-- External icon library: Bootstrap Icons (credited in the footer and README) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Our own style sheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- HEADER: name of the photographer + navigation menu -->
+  <header class="site-header">
+    <a class="logo" href="#top">Isabella Finholdt</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO: first thing the visitor sees -->
+    <section class="hero">
+      <h1>Isabella Finholdt</h1>
+      <p>Photographer and photojournalist · São Paulo, Brazil</p>
+      <a class="button" href="#projects">See the work <i class="bi bi-arrow-down"></i></a>
+    </section>
+
+    <!-- ABOUT: photo + biography (text from isabellafinholdt.com.br/about) -->
+    <section id="about" class="about">
+      <img src="images/isabella-at-work.jpg" alt="Isabella Finholdt photographing a crowd from above a barrier">
+      <div>
+        <h2>About</h2>
+        <p>Isabella Finholdt is a Brazilian freelance photographer and photojournalist based in São Paulo, Brazil.
+          She has a BA and MA degree in Fine Arts - photography at USP (University of São Paulo) and has been
+          developing long-term documentary projects about her own community since 2018.</p>
+        <p>She is an alumna of VII Academy and contributes to national and international media, covering stories
+          on human rights, politics, youth, culture and socio-environmental issues.</p>
+        <p><strong>Clients:</strong> Vogue, Stern, Estadão, Metrópoles, Sumaúma, Fluter, OCCRP, Datum, Taz, Zeit,
+          Forum, Frankfurter Rundschau, NZZ, Spektrum.de, DoppelPunkt, Publicis Group, Museu Afro Brasil and others.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS: photo grid built with Flexbox (see .gallery in style.css) -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="gallery">
+        <img src="images/project-1.jpg" alt="A girl whispering into another girl's ear">
+        <img src="images/project-2.jpg" alt="A young woman climbing a metal fence at dusk while a boy watches">
+        <img src="images/project-3.jpg" alt="Portrait of a young man in warm light">
+        <img src="images/project-4.jpg" alt="A small white hut on a metal footbridge among trees">
+        <img src="images/project-5.jpg" alt="A man touching a tree stump in a foggy park">
+        <img src="images/project-6.jpg" alt="A large flag carried by a crowd in a city street at sunset">
+      </div>
+    </section>
+
+    <!-- AWARDS: list of real awards and education -->
+    <section id="awards">
+      <h2>Awards and education</h2>
+      <ul class="list">
+        <li><i class="bi bi-trophy"></i> 2024 · DSW Deutsche Stiftung Weltbevölkerung, Young Talent Prize, FGM in The Gambia (with Miri Watson)</li>
+        <li><i class="bi bi-trophy"></i> 2023 · Fellowship, CCP Cross Culture Program, Germany</li>
+        <li><i class="bi bi-trophy"></i> 2022 · Award of Excellence, “Antes de Ir” (Before I Go), Alexia Grant Foundation</li>
+        <li><i class="bi bi-mortarboard"></i> 2020 – 2022 · MFA, Master in Photography, Fine Arts, University of São Paulo (ECA-USP)</li>
+        <li><i class="bi bi-mortarboard"></i> 2011 – 2017 · BFA, Engraving and Photography, University of São Paulo (ECA-USP)</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT: direct links + a form checked by js/script.js -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact">
+
+        <!-- Direct contact links -->
+        <ul class="list">
+          <li><i class="bi bi-envelope"></i> <a href="mailto:isabella.finholdt@gmail.com">isabella.finholdt@gmail.com</a></li>
+          <li><i class="bi bi-whatsapp"></i> <a href="https://wa.me/5511958006225">WhatsApp +55 11 95800-6225</a></li>
+          <li><i class="bi bi-instagram"></i> <a href="https://www.instagram.com/isabellafinholdt/">Instagram</a></li>
+          <li><i class="bi bi-linkedin"></i> <a href="https://www.linkedin.com/in/isabella-finholdt-ab459a120/">LinkedIn</a></li>
+        </ul>
+
+        <!-- Contact form: "novalidate" turns off the browser checks, so our JS does them -->
+        <form id="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" type="text">
+
+          <label for="email">E-mail</label>
+          <input id="email" type="email">
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="4"></textarea>
+
+          <button class="button" type="submit">Send <i class="bi bi-send"></i></button>
+          <!-- The JS writes error or success messages here -->
+          <p id="form-message"></p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER: copyright and credits -->
+  <footer>
+    <p>Photos and texts © Isabella Finholdt, from
+      <a href="https://www.isabellafinholdt.com.br">isabellafinholdt.com.br</a>.
+      Icons: <a href="https://icons.getbootstrap.com/">Bootstrap Icons</a> (MIT licence).</p>
+    <p>Model site by Milena Maestrelli Varela, Web Communication exam, Università degli Studi di Milano.</p>
+  </footer>
+
+  <!-- Our JavaScript, loaded at the end so the HTML already exists when it runs -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
