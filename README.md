@@ -9,8 +9,8 @@ based in São Paulo, Brazil. Her current site (made with Wix) is
 
 ## How to view it
 
-- **Web site:** https://mimaestrelli.github.io/isabella-finholdt/
-- **Presentation:** https://mimaestrelli.github.io/isabella-finholdt/slides/
+- **Web site:** https://milena-maestrelli.github.io/isabella-finholdt/
+- **Presentation:** https://milena-maestrelli.github.io/isabella-finholdt/slides/
   (use the arrow keys to move between slides)
 
 To open it on your own computer, download the repository and open `index.html` in a browser.
