@@ -12,7 +12,7 @@ Milena Maestrelli Varela · Web Communication · UniMi
 - Her current site is built with Wix, a CMS
 - Goal: a simple, fast, hand-coded site that shows her work, her awards and how to contact her
 
-[See the site](https://GITHUB-USER.github.io/isabella-finholdt/)
+[See the site](https://milena-maestrelli.github.io/isabella-finholdt/)
 
 ---
 
