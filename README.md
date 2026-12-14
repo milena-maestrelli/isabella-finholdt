@@ -14,7 +14,8 @@ based in São Paulo, Brazil. Her current site (made with Wix) is
 `css/style.css`    All the styles; layout with Flexbox, responsive media query
 `js/script.js`     Checks the contact form and opens the e-mail app         
 `images/`          Photos by Isabella Finholdt; `images/clients/` = client logos
-`slides/`          Technical presentation (Markdown + Reveal.js)             
+`slides/`          Technical presentation (`slides.qmd` source + Reveal.js)  
+`LICENSE`          MIT licence for the code  
 
 **Technologies**
 
