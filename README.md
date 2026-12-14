@@ -15,23 +15,27 @@ based in São Paulo, Brazil. Her current site (made with Wix) is
 `js/script.js`     Checks the contact form and opens the e-mail app         
 `images/`          Photos by Isabella Finholdt; `images/clients/` = client logos
 `slides/`          Technical presentation (`slides.qmd` source + Reveal.js)  
-`LICENSE`          MIT licence for the code  
 
 **Technologies**
 
-HTML5, CSS3 (Flexbox), JavaScript, Bootstrap Icons, Reveal.js, Git, GitHub Pages. No CMS.
+HTML5, CSS3 (Flexbox), JavaScript, Reveal.js, Git, GitHub Pages. No CMS.
 
 **Credits**
 
 - Photos and texts from Isabella Finholdt, [isabellafinholdt.com.br](https://www.isabellafinholdt.com.br), used with her permission
-- Client logos: [Wikimedia Commons](https://commons.wikimedia.org/), public domain, except the [taz logo](https://commons.wikimedia.org/wiki/File:Taz_Logo.svg) (CC BY-SA 4.0, vector by Universalamateur). Client logos are trademarks of their owners
-- Icons: [Bootstrap Icons](https://icons.getbootstrap.com/) v1.11.3, MIT licence, loaded from jsDelivr
-- Font: [Oswald](https://fonts.google.com/specimen/Oswald) from Google Fonts, SIL Open Font License
+- Client logos are trademarks of their owners
+- Icons from icons 8
+- Font Oswald from Google Fonts
 - Presentation framework [Reveal.js](https://revealjs.com/) v5.1.0, MIT licence, loaded from jsDelivr.
+
+**AI USE**
+For questions regarding the Gift Hub, downloading clients logos, assistance with code functions and other issues.
+
+
 
 **Licence**
 
-The code is released under the MIT licence (see `LICENSE`). Photos and texts remain © Isabella Finholdt.
+Photos and texts remain © Isabella Finholdt.
 
 ## AI use
 
