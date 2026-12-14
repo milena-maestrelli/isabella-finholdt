@@ -29,8 +29,7 @@ HTML5, CSS3 (Flexbox), JavaScript, Reveal.js, Git, GitHub Pages. No CMS.
 - Presentation framework [Reveal.js](https://revealjs.com/) v5.1.0, MIT licence, loaded from jsDelivr.
 
 **AI USE**
-Claude for questions regarding the Gift Hub, downloading clients logos, assistance with code functions and other issues.
-
+Claude in the index and css and images folder. Used to help me with questions regarding the Gift Hub, downloading clients logos, assistance with code functions and other issues.
 
 
 **Licence**
