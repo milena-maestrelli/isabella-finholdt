@@ -195,11 +195,6 @@ nav a:hover {
   opacity: 0.7;
 }
 
-.clients img:hover {
-  filter: none;                    /* original colours on mouse over */
-  opacity: 1;
-}
-
 .client-names {
   text-align: center;
   margin-top: 2rem;
