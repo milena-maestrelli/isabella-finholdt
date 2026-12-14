@@ -50,7 +50,7 @@ LICENSE           MIT licence for the code
 
 ## <i class="bi bi-robot"></i> AI use and credits
 
-- **AI use:** Claude wrote the first version of the code of the site and of these slides, following my requests and corrections. Details in README.md
+- **AI use:** Claude For questions regarding the Gift Hub, downloading clients images, assistance with code functios and other issues. Details in README.md
 - Photos and texts © Isabella Finholdt (isabellafinholdt.com.br)
 - Client logos: Wikimedia Commons
 - Oswald font (SIL OFL), Reveal.js and Bootstrap Icons (MIT licence)
