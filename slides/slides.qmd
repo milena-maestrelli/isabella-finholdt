@@ -42,9 +42,9 @@ LICENSE           MIT licence for the code
 
 ## <i class="bi bi-journal-text"></i> Lessons learnt
 
-- [MILENA: write here what you learnt]
-- [MILENA: what was difficult]
-- [MILENA: what you would do differently]
+- That a hover effect can be made with CSS only, using the :hover pseudo-class, opacity and transition. So the text is already on HTML index, but appears with the CSS function
+- How to browse gifthub (Previous experience was with VSCode)
+- Its hard to give the pictures emphasis
 
 ---
 
