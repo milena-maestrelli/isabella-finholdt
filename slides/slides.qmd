@@ -44,6 +44,7 @@ LICENSE           MIT licence for the code
 
 - Add more photos
 - Option to click on each project to see its photos
+- A possible newsletter to send photos of Isabella's new projects
 
 ---
 
