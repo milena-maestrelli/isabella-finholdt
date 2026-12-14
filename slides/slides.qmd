@@ -40,6 +40,13 @@ LICENSE           MIT licence for the code
 
 ---
 
+## <i class="bi bi-calendar-check"></i> Long-term plans
+
+- Add more photos
+- Option to click on each project to see its photos
+
+---
+
 ## <i class="bi bi-journal-text"></i> Lessons learnt
 
 - That a hover effect can be made with CSS only, using the :hover pseudo-class, opacity and transition. So the text is already on HTML index, but appears with the CSS function
