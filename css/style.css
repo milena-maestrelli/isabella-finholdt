@@ -694,7 +694,7 @@ h3 {
   margin: 0;
   padding: 0;
   border: 0;
-  background: rgba(6, 6, 6, 0.97);
+  background: #070707;
   color: var(--fg);
   display: none;
   grid-template-columns: 1fr 24rem;
@@ -805,11 +805,14 @@ h3 {
   transition: background 0.3s, border-color 0.3s;
 }
 
-.lb-btn:hover,
-.lb-btn:focus-visible {
+.lb-btn:hover {
   background: var(--red);
   border-color: var(--red);
-  outline: none;
+}
+
+.lb-btn:focus-visible {
+  outline: 1px solid var(--fg);
+  outline-offset: 2px;
 }
 
 .lb-close {
