@@ -1,186 +1,399 @@
 <!DOCTYPE html>
-<!-- Web site for photojournalist Isabella Finholdt.
-     Web Communication exam project. -->
 <html lang="en">
 
 <head>
-  <!-- Character set and responsive viewport (needed for mobile) -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Isabella Finholdt, freelancer photographer and photojournalist based in São Paulo, Brasil.">
-  <title>Isabella Finholdt | Photojournalist</title>
-
-  <!-- External icon library: Bootstrap Icons (credited in the footer and README) -->
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Isabella Finholdt | Photographer and photojournalist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500&amp;family=Inter:wght@300;400;500&amp;display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <!-- Font: Oswald from Google Fonts, for titles (credited in README) -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&amp;display=swap">
-  <!-- Our own style sheet -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-  <!-- HEADER: name of the photographer + navigation menu -->
-  <header class="site-header">
-    <a class="logo" href="#top">Isabella Finholdt</a>
-    <nav>
+  <header class="site-header" id="top">
+    <a class="logo" href="#intro">Isabella Finholdt</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#editorial">Editorial</a>
+      <a href="#commercial">Commercial</a>
       <a href="#about">About</a>
       <a href="#clients">Clients</a>
-      <a href="#projects">Projects</a>
-      <a href="#awards">Awards</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
+  <main>
 
-    <!-- HERO: first thing the visitor sees -->
-    <section class="hero">
-      <h1>Isabella Finholdt</h1>
-      <p>Photographer and photojournalist · São Paulo, Brasil</p>
-      <a class="button" href="#projects">See the work <i class="bi bi-arrow-down"></i></a>
+    <section id="intro" class="intro">
+      <p class="eyebrow reveal">São Paulo, Brasil</p>
+      <h1 class="reveal">Isabella<br>Finholdt</h1>
+      <p class="intro-role reveal">Photographer and photojournalist</p>
+      <p class="intro-text reveal">Covering stories on human rights, politics, youth, culture and socio-environmental issues.</p>
+      <a class="scroll-cue reveal" href="#projects">See the work <i class="bi bi-arrow-down"></i></a>
     </section>
 
-    <!-- ABOUT: photo + biography (text from isabellafinholdt.com.br/about) -->
-    <section id="about" class="about">
-      <img src="images/isabella-at-work.jpg" alt="Isabella Finholdt photographing a crowd from above a barrier">
-      <div>
-        <h2>About</h2>
-        <p>São Paulo, Brasil. 1993</p>
-        <p>Isabella Finholdt is Brazilian freelancer photographer and photojournalist based in São Paulo, Brasil.
-          She has a BA and MA degree in fine Arts - photography at USP (University of Sao Paulo) and has been
-          developing long-term documentary projects about her own community since 2018.</p>
-        <p>She is an alumni of VII Academy and contributes with national and international media, covering stories
-          on human rights, politics, youth, culture and socio-environmental issues. In 2023 she received a fellowship
-          from CCP - IFA - Germany where she stayed with Zeitenspiegel agentur for 3 months, furthermore living in
-          the country for a year and contributing with writers and local media.</p>
-        <p>In 2024 together with journalist Miri Watson she received a young talent prize of DSW - Deutsche Stiftung
-          Weltbevölkerung for their research reportage about FGM - Female genital mutilation in The Gambia.</p>
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <span class="section-index">01</span>
+        <h2>Projects</h2>
       </div>
-    </section>
-
-    <!-- CLIENTS: logos side by side with Flexbox (see .clients in style.css).
-         Logos from Wikimedia Commons; clients with no logo found are written as text. -->
-    <section id="clients">
-      <h2>Clients</h2>
-      <div class="clients">
-        <img src="images/clients/vogue.svg" alt="Vogue">
-        <img src="images/clients/stern.svg" alt="Stern">
-        <img src="images/clients/estadao.svg" alt="Estadão">
-        <img src="images/clients/metropoles.svg" alt="Metrópoles">
-        <img src="images/clients/occrp.png" alt="OCCRP">
-        <img src="images/clients/taz.svg" alt="taz">
-        <img src="images/clients/frankfurter-rundschau.svg" alt="Frankfurter Rundschau">
-        <img src="images/clients/nzz.svg" alt="NZZ">
-        <img src="images/clients/spektrum.svg" alt="Spektrum.de">
-      </div>
-      <p class="client-names">Sumaúma · Fluter · Datum · Zeit · Forum · DoppelPunkt · Publicis Group ·
-        Museu Afro Brasil · Tupi Mobilidades · Formigas de Embaúba (NGO) · Bolzano Group Cycling</p>
-    </section>
-
-    <!-- PROJECTS: photo grid built with Flexbox (see .gallery in style.css) -->
-    <section id="projects">
-      <h2>Projects</h2>
-      <!-- Each photo is a <figure>; its <figcaption> (project title and text from her site) appears on mouse over -->
-      <div class="gallery">
-        <figure>
-          <img src="images/project-1.jpg" alt="A girl whispering into another girl's ear">
+      <div class="projects" data-gallery="projects">
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Antes de Ir (2018 - ongoing)"><img src="images/project-1.jpg" width="945" height="631" alt="Photo by Isabella Finholdt from &quot;Antes de Ir (2018 - ongoing)&quot;" loading="lazy"></button>
           <figcaption>
             <h3>Antes de Ir (2018 - ongoing)</h3>
-            <p>Before I go is a project about my own community, a housing complex called “Vale dos Pinheiros” in Taboão da Serra, a municipality in suburban area of São Paulo, Br. It started with the aim of portraying the life of most of the 7.500 residents and the place itself. Over time, my gaze turned to the children, teenagers, and young people of the place, especially my girl neighbors. It's a way of saying goodbye to the place I grew up and lived for more than 21 years, and also a farewell to adolescence, a reflection on the time and transition between childhood, youth, and adult life.</p>
+            <div class="desc"><p>Before I go is a project about my own community, a housing complex called “Vale dos Pinheiros” in Taboão da Serra, a municipality in suburban area of São Paulo, Br.</p><p>It started with the aim of portraying the life of most of the 7.500 residents and the place itself. Over time, my gaze turned to the children, teenagers, and young people of the place, especially my girl neighbors. It's a way of saying goodbye to the place I grew up and lived for more than 21 years, and also a farewell to adolescence, a reflection on the time and transition between childhood, youth, and adult life.</p></div>
           </figcaption>
         </figure>
-        <figure>
-          <img src="images/project-2.jpg" alt="A young woman climbing a metal fence at dusk while a boy watches">
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Sede (2021 - 2023 )"><img src="images/project-2.jpg" width="945" height="631" alt="Photo by Isabella Finholdt from &quot;Sede (2021 - 2023 )&quot;" loading="lazy"></button>
           <figcaption>
             <h3>Sede (2021 - 2023 )</h3>
-            <p>Sede is one of the only public leisure spaces in my hometown, Taboao da Serra, SP, Brazil. Many young people can only find a safe and healthy space outside their homes; be themselves with friends and they can fully experience their identities with autonomy and freedom. In Br portuguese it is an ambiguous name: means a meeting place, but also "thirst", like those who have a voracious desire for something, as we always have in adolescence and youth.</p>
+            <div class="desc"><p>Sede is one of the only public leisure spaces in my hometown, Taboao da Serra, SP, Brazil. Many young people can only find a safe and healthy space outside their homes; be themselves with friends and they can fully experience their identities with autonomy and freedom. In Br portuguese it is an ambiguous name: means a meeting place, but also &quot;thirst&quot;, like those who have a voracious desire for something, as we always have in adolescence and youth.</p></div>
           </figcaption>
         </figure>
-        <figure>
-          <img src="images/project-3.jpg" alt="Portrait of a young man in warm light">
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Portraits"><img src="images/project-3.jpg" width="1051" height="1575" alt="Photo by Isabella Finholdt from &quot;Portraits&quot;" loading="lazy"></button>
           <figcaption>
             <h3>Portraits</h3>
-            <p>Portraiture from assignments to personal projects.</p>
+            <div class="desc"><p>Portraiture from assignments to personal projects.</p></div>
           </figcaption>
         </figure>
-        <figure>
-          <img src="images/project-4.jpg" alt="A small white hut on a metal footbridge among trees">
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2024 - Postcards from Arles"><img src="images/project-4.jpg" width="1051" height="1575" alt="Photo by Isabella Finholdt from &quot;2024 - Postcards from Arles&quot;" loading="lazy"></button>
           <figcaption>
             <h3>2024 - Postcards from Arles</h3>
-            <p>During Level 3 fellowship of the Program for Narrative and Documentary Practice in Arles, France, of VII Academy and VII Foundation, I developed a series that shows the famous city throughout a more silent point of view.</p>
+            <div class="desc"><p>During Level 3 fellowship of the Program for Narrative and Documentary Practice in Arles, France, of VII Academy and VII Foundation, I developed a series that shows the famous city throughout a more silent point of view.</p></div>
           </figcaption>
         </figure>
-        <figure>
-          <img src="images/project-5.jpg" alt="A man touching a tree stump in a foggy park">
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Arnold Uhlenkamp, 1 in 6 by 2030"><img src="images/project-5.jpg" width="1592" height="1063" alt="Photo by Isabella Finholdt from &quot;Arnold Uhlenkamp, 1 in 6 by 2030&quot;" loading="lazy"></button>
           <figcaption>
             <h3>Arnold Uhlenkamp, 1 in 6 by 2030</h3>
           </figcaption>
         </figure>
-        <figure>
-          <img src="images/project-6.jpg" alt="A large flag carried by a crowd in a city street at sunset">
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: We're nothing!? (2023 - ongoing)"><img src="images/project-6.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;We're nothing!? (2023 - ongoing)&quot;" loading="lazy"></button>
           <figcaption>
             <h3>We're nothing!? (2023 - ongoing)</h3>
-            <p>“We're nothing!?” is a story about the lives of marginalized outskirts LGBTQIA+ teens and youth from São Paulo. Brazil has its youngest population ever. In 2020, around 50 million people were aged 15 to 29, a pivotal time in self-development. Despite more fluid and self-determined sexual experiences, this generation faces prejudice, discrimination, and violence. Shockingly, Brazil records one LGBTQIA+ person murdered every 34 hours, leading global transgender homicide rates for 14 consecutive years. Childhood and adolescent transsexuality remains underexplored in Brazil, contrasting with urgent global discussions. How can we protect today's queer and trans Brazilian youth, especially those on the margins, from becoming tomorrow's victims?</p>
+            <div class="desc"><p>“We're nothing!?” is a story about the lives of marginalized outskirts LGBTQIA+ teens and youth from São Paulo. Brazil has its youngest population ever. In 2020, around 50 million people were aged 15 to 29, a pivotal time in self-development. Despite more fluid and self-determined sexual experiences, this generation faces prejudice, discrimination, and violence. Shockingly, Brazil records one LGBTQIA+ person murdered every 34 hours, leading global transgender homicide rates for 14 consecutive years. Childhood and adolescent transsexuality remains underexplored in Brazil, contrasting with urgent global discussions. How can we protect today's queer and trans Brazilian youth, especially those on the margins, from becoming tomorrow's victims?</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Ehrhart Schwab, 1 in 6 by 2030"><img src="images/project-7.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;Ehrhart Schwab, 1 in 6 by 2030&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>Ehrhart Schwab, 1 in 6 by 2030</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Gambia utopia (2024)"><img src="images/project-8.jpg" width="1202" height="1800" alt="Photo by Isabella Finholdt from &quot;Gambia utopia (2024)&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>Gambia utopia (2024)</h3>
+            <div class="desc"><p>still under construction, and seems that is already in ruins</p></div>
           </figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- AWARDS: list of real awards and education -->
-    <section id="awards">
-      <h2>Awards and education</h2>
-      <ul class="list">
-        <li><i class="bi bi-trophy"></i> 2024 - DSW Deutsche Stiftung Weltbevölkerung - Young Talent Prize, FGM in Gambia - with Miri Watson</li>
-        <li><i class="bi bi-trophy"></i> 2023 - Fellowship - CCP - Cross Culture Program - Germany</li>
-        <li><i class="bi bi-trophy"></i> 2022 - Award of Excellence - “Antes de Ir” (Before I Go) Project Alexia Grant Foundation</li>
-        <li><i class="bi bi-mortarboard"></i> 2020 | 2022 - MFA, Master in Photography, Fine Arts, University of São Paulo, ECA. USP (CAPES Scholarship)</li>
-        <li><i class="bi bi-mortarboard"></i> 2019 | 2020 Photography Technician. (Scholarship) SENAC Lapa Scipião.</li>
-        <li><i class="bi bi-mortarboard"></i> 2011 | 2017 BFA, Engraving and Photography. University of São Paulo, ECA. USP</li>
-      </ul>
+    <section id="editorial" class="section">
+      <div class="section-head reveal">
+        <span class="section-index">02</span>
+        <h2>Editorial</h2>
+      </div>
+      <div class="masonry" data-gallery="editorial">
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2025 - Napoli Vulcanos"><img src="images/editorial/editorial-01.jpg" width="1575" height="1181" alt="Photo by Isabella Finholdt from &quot;2025 - Napoli Vulcanos&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2025 - Napoli Vulcanos</h3>
+            <div class="desc"><p>In June 2025, Markus Wanzeck and I spent 4 days in Napoli and Puzzuoli to report on the stories of the Napoli Bay, its volcanoes, and the Bradyseism. Campi Flegrei, Sulfatara, Fumarole Pisciarelli, and Vesúvio. We interviewed people affected by the phenomenon, specialists such as Giuseppe Mastrolorenzo and Mauro De Vito.</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2026 - Carnaval"><img src="images/editorial/editorial-02.jpg" width="864" height="574" alt="Photo by Isabella Finholdt from &quot;2026 - Carnaval&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2026 - Carnaval</h3>
+            <div class="desc"><p>São Paulo carnaval for Estadão Newspaper.</p><p>Blocos: Carnaval, Explode Coração, Se fui triste não me lembro Di ferreira and Te amo sem culpa Carol Biazin.</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2024 - FGM - Female genital mutilation in Gambia."><img src="images/editorial/editorial-03.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;2024 - FGM - Female genital mutilation in Gambia.&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2024 - FGM - Female genital mutilation in Gambia.</h3>
+            <div class="desc"><p>FGM is still a reality for many girls and women around the world. In the Gambia has been banned by law since 2015. Recently in march gambian National assembly tried to ban the law that protects women and girls from the harmful practice. Fortunately the ban of the law didn't pass, but the struggle for basic women's rights is a constant issue.</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2024 - 7th September - Brazil Independence Day"><img src="images/editorial/editorial-04.jpg" width="1500" height="1001" alt="Photo by Isabella Finholdt from &quot;2024 - 7th September - Brazil Independence Day&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2024 - 7th September - Brazil Independence Day</h3>
+            <div class="desc"><p>Ex-brazilian president Jair Bolsonaro and allies in Sao Paulo´s demonstration.</p><p>for Metropoles.</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2022 / 2023 - Vogue - LGBTQIA+ São Paulo Pride"><img src="images/editorial/editorial-05.jpg" width="945" height="631" alt="Photo by Isabella Finholdt from &quot;2022 / 2023 - Vogue - LGBTQIA+ São Paulo Pride&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2022 / 2023 - Vogue - LGBTQIA+ São Paulo Pride</h3>
+            <div class="desc"><p>Brazilian Pride Parade is the biggest of the world and celebrates the life and struggles of LGBTQ people. Brazil is the country that most murdered queer people in the world.</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2022 - Soy and land grabbing, in Matopiba - OCCRP"><img src="images/editorial/editorial-06.jpg" width="1260" height="709" alt="Photo by Isabella Finholdt from &quot;2022 - Soy and land grabbing, in Matopiba - OCCRP&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2022 - Soy and land grabbing, in Matopiba - OCCRP</h3>
+            <div class="desc"><p>Together with journalist Eduardo Goulart, we drove exactly 1950 km in the Matopiba region, the &quot;last agricultural frontier in the country&quot; in the Brazilian cerrado, which is being consumed by soy plantations. We visited 4 different communities and drove through lands that are part of the biggest land-grabbing robbery in Brazil. Home to thousands of Indigenous, quilombolas and families and people who have maintained a traditional way of life like the geraizeros and riverside people.</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2023 - Wunder im Wasser, Leben Jetzt"><img src="images/editorial/editorial-07.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;2023 - Wunder im Wasser, Leben Jetzt&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2023 - Wunder im Wasser, Leben Jetzt</h3>
+            <div class="desc"><p>&quot;Miracles in water&quot;</p><p>Therapies can benefit people with disabilities living in the slums of São Paulo. In the Instituto Agua Cristalina, co-founded by the Steyler missionaries, they still get the important hydrotherapy. For free - and with success.</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2023 - 38 Stunden nach Lula"><img src="images/editorial/editorial-08.jpg" width="1260" height="841" alt="Photo by Isabella Finholdt from &quot;2023 - 38 Stunden nach Lula&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2023 - 38 Stunden nach Lula</h3>
+            <div class="desc"><p>Niklas Franzen words:</p><p>Maria Gomes leaving Rio for a caravan towards Lulas's inauguration. Maria Monteiro Gomes was looking forward to attending Lula da Silva's inauguration. She applauds. But what does the new president mean for Brazil?</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2024 - Vaude - Stern"><img src="images/editorial/editorial-09.jpg" width="1202" height="1800" alt="Photo by Isabella Finholdt from &quot;2024 - Vaude - Stern&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2024 - Vaude - Stern</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2023 - A voice for women in Afeghanistan -  Share Magazine"><img src="images/editorial/editorial-10.jpg" width="1200" height="1800" alt="Photo by Isabella Finholdt from &quot;2023 - A voice for women in Afeghanistan -  Share Magazine&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2023 - A voice for women in Afeghanistan -  Share Magazine</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2022 - In a hungry Brazil, voting is the last priority - Sumaúma"><img src="images/editorial/editorial-11.jpg" width="1362" height="909" alt="Photo by Isabella Finholdt from &quot;2022 - In a hungry Brazil, voting is the last priority - Sumaúma&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2022 - In a hungry Brazil, voting is the last priority - Sumaúma</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Brazil Election"><img src="images/editorial/editorial-12.jpg" width="1260" height="840" alt="Photo by Isabella Finholdt from &quot;Brazil Election&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>Brazil Election</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2024 - Mushrooms, Infinite Roots"><img src="images/editorial/editorial-13.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;2024 - Mushrooms, Infinite Roots&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2024 - Mushrooms, Infinite Roots</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2023 - Feira Nacional MST, Mídia Ninja"><img src="images/editorial/editorial-14.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;2023 - Feira Nacional MST, Mídia Ninja&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2023 - Feira Nacional MST, Mídia Ninja</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2023 - Brazilian Carnival"><img src="images/editorial/editorial-15.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;2023 - Brazilian Carnival&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2023 - Brazilian Carnival</h3>
+            <div class="desc"><p>for Estadao</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2024 - E-Bike, Mobility, Estadão"><img src="images/editorial/editorial-16.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;2024 - E-Bike, Mobility, Estadão&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2024 - E-Bike, Mobility, Estadão</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2023 - Alex Lux, Lekao, Bodybuilder with paralysis, Estadão"><img src="images/editorial/editorial-17.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;2023 - Alex Lux, Lekao, Bodybuilder with paralysis, Estadão&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2023 - Alex Lux, Lekao, Bodybuilder with paralysis, Estadão</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: 2022 - Chirley Pankará, Sumaúma"><img src="images/editorial/editorial-18.jpg" width="1800" height="1202" alt="Photo by Isabella Finholdt from &quot;2022 - Chirley Pankará, Sumaúma&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>2022 - Chirley Pankará, Sumaúma</h3>
+          </figcaption>
+        </figure>
+      </div>
     </section>
 
-    <!-- CONTACT: direct links + a form checked by js/script.js -->
-    <section id="contact">
-      <h2>Contact</h2>
-      <div class="contact">
+    <section id="commercial" class="section">
+      <div class="section-head reveal">
+        <span class="section-index">03</span>
+        <h2>Commercial</h2>
+      </div>
+      <div class="masonry masonry-small" data-gallery="commercial">
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Bolzano Cycling Group - 2025"><img src="images/commercial/commercial-1.jpg" width="1500" height="1001" alt="Photo by Isabella Finholdt from &quot;Bolzano Cycling Group - 2025&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>Bolzano Cycling Group - 2025</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Museu Afro Brasil"><img src="images/commercial/commercial-2.jpg" width="1050" height="765" alt="Photo by Isabella Finholdt from &quot;Museu Afro Brasil&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>Museu Afro Brasil</h3>
+            <div class="desc"><p>Art reproduction for the collection of Museu Afro Brasil</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Corporate Portraits"><img src="images/commercial/commercial-3.jpg" width="917" height="1378" alt="Photo by Isabella Finholdt from &quot;Corporate Portraits&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>Corporate Portraits</h3>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: SPIW - São Paulo Innovation Week - Estadāo"><img src="images/commercial/commercial-4.jpg" width="1378" height="917" alt="Photo by Isabella Finholdt from &quot;SPIW - São Paulo Innovation Week - Estadāo&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>SPIW - São Paulo Innovation Week - Estadāo</h3>
+            <div class="desc"><p>The first edition of @_spiw, São Paulo Innovation Week, the event focused on innovation and technology traditionally held in Rio, took place at Arena Pacaembu between May 13th and 15th, and brought together more than 80,000 people, with a program that also took place in the city's CEUs (Unified Educational Centers) 16th to 17th May.</p></div>
+          </figcaption>
+        </figure>
+        <figure class="tile reveal">
+          <button class="tile-open" type="button" aria-label="Open photo: Movie Still"><img src="images/commercial/commercial-5.jpg" width="1289" height="857" alt="Photo by Isabella Finholdt from &quot;Movie Still&quot;" loading="lazy"></button>
+          <figcaption>
+            <h3>Movie Still</h3>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
 
-        <!-- Direct contact links -->
-        <ul class="list">
-          <li><i class="bi bi-envelope"></i> <a href="mailto:isabella.finholdt@gmail.com">isabella.finholdt@gmail.com</a></li>
-          <li><i class="bi bi-whatsapp"></i> <a href="https://wa.me/5511958006225">WhatsApp +55 11 958006225</a></li>
-          <li><i class="bi bi-instagram"></i> <a href="https://www.instagram.com/isabellafinholdt/">Instagram</a></li>
-          <li><i class="bi bi-linkedin"></i> <a href="https://www.linkedin.com/in/isabella-finholdt-ab459a120/">LinkedIn</a></li>
-        </ul>
+    <section id="about" class="section about">
+      <div class="section-head reveal">
+        <span class="section-index">04</span>
+        <h2>About</h2>
+      </div>
+      <div class="about-grid">
+        <figure class="about-photo reveal">
+          <img src="images/isabella-at-work.jpg" alt="Isabella Finholdt photographing a crowd from above a barrier" loading="lazy">
+        </figure>
+        <div class="about-text reveal">
+          <p class="about-place">São Paulo, Brasil. 1993</p>
+          <p class="lead">Isabella Finholdt is Brazilian freelancer photographer and photojournalist based in São Paulo, Brasil.
+            She has a BA and MA degree in fine Arts - photography at USP (University of Sao Paulo) and has been
+            developing long-term documentary projects about her own community since 2018.</p>
+          <p>She is an alumni of VII Academy and contributes with national and international media, covering stories
+            on human rights, politics, youth, culture and socio-environmental issues. In 2023 she received a fellowship
+            from CCP - IFA - Germany where she stayed with Zeitenspiegel agentur for 3 months, furthermore living in
+            the country for a year and contributing with writers and local media.</p>
+          <p>In 2024 together with journalist Miri Watson she received a young talent prize of DSW - Deutsche Stiftung
+            Weltbevölkerung for their research reportage about FGM - Female genital mutilation in The Gambia.</p>
+        </div>
+      </div>
 
-        <!-- Contact form: "novalidate" turns off the browser checks, so our JS does them -->
-        <form id="contact-form" novalidate>
-          <label for="name">Name</label>
-          <input id="name" type="text">
+      <div class="cv">
+        <div class="cv-block reveal">
+          <h3>Awards</h3>
+          <ul class="timeline">
+            <li><span>2024</span> DSW Deutsche Stiftung Weltbevölkerung - Young Talent Prize, FGM in Gambia - with Miri Watson</li>
+            <li><span>2023</span> Fellowship - CCP - Cross Culture Program - Germany</li>
+            <li><span>2022</span> Award of Excellence - “Antes de Ir” (Before I Go) Project Alexia Grant Foundation</li>
+          </ul>
+        </div>
+        <div class="cv-block reveal">
+          <h3>Education</h3>
+          <ul class="timeline">
+            <li><span>2020 | 2022</span> MFA, Master in Photography, Fine Arts, University of São Paulo, ECA. USP (CAPES Scholarship)</li>
+            <li><span>2019 | 2020</span> Photography Technician. (Scholarship) SENAC Lapa Scipião.</li>
+            <li><span>2011 | 2017</span> BFA, Engraving and Photography. University of São Paulo, ECA. USP</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-          <label for="email">E-mail</label>
-          <input id="email" type="email">
+    <section id="clients" class="clients-band">
+      <div class="section">
+        <div class="section-head reveal">
+          <span class="section-index">05</span>
+          <h2>Clients</h2>
+        </div>
+        <div class="logos reveal">
+          <img src="images/clients/vogue.svg" alt="Vogue">
+          <img src="images/clients/stern.svg" alt="Stern">
+          <img src="images/clients/estadao.svg" alt="Estadão">
+          <img src="images/clients/metropoles.svg" alt="Metrópoles">
+          <img src="images/clients/occrp.png" alt="OCCRP">
+          <img src="images/clients/taz.svg" alt="taz">
+          <img src="images/clients/frankfurter-rundschau.svg" alt="Frankfurter Rundschau">
+          <img src="images/clients/nzz.svg" alt="NZZ">
+          <img src="images/clients/spektrum.svg" alt="Spektrum.de">
+        </div>
+        <p class="client-names reveal">Sumaúma · Fluter · Datum · Zeit · Forum · DoppelPunkt · Publicis Group ·
+          Museu Afro Brasil · Tupi Mobilidades · Formigas de Embaúba (NGO) · Bolzano Group Cycling</p>
+      </div>
+    </section>
 
-          <label for="message">Message</label>
-          <textarea id="message" rows="4"></textarea>
-
-          <button class="button" type="submit">Send <i class="bi bi-send"></i></button>
-          <!-- The JS writes error or success messages here -->
-          <p id="form-message"></p>
+    <section id="contact" class="section contact">
+      <div class="section-head reveal">
+        <span class="section-index">06</span>
+        <h2>Contact</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-links reveal">
+          <a class="big-mail" href="mailto:isabella.finholdt@gmail.com">isabella.finholdt@gmail.com</a>
+          <ul class="socials">
+            <li><a href="https://wa.me/5511958006225"><i class="bi bi-whatsapp"></i> WhatsApp +55 11 958006225</a></li>
+            <li><a href="https://www.instagram.com/isabellafinholdt/"><i class="bi bi-instagram"></i> Instagram</a></li>
+            <li><a href="https://www.linkedin.com/in/isabella-finholdt-ab459a120/"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form reveal" novalidate>
+          <div class="field">
+            <input id="name" type="text" placeholder=" " autocomplete="name">
+            <label for="name">Name</label>
+          </div>
+          <div class="field">
+            <input id="email" type="email" placeholder=" " autocomplete="email">
+            <label for="email">E-mail</label>
+          </div>
+          <div class="field">
+            <textarea id="message" rows="5" placeholder=" "></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button class="button" type="submit">Send <i class="bi bi-arrow-right"></i></button>
+          <p id="form-message" role="status"></p>
         </form>
-
       </div>
     </section>
 
   </main>
 
-  <!-- FOOTER -->
-  <footer>
+  <footer class="site-footer">
     <p>Photos and texts © Isabella Finholdt</p>
-    <p>Model site by Milena Maestrelli Varela, Università degli Studi di Milano.</p>
+    <p>Site by Milena Maestrelli Varela · Client logos: <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> (taz logo CC BY-SA 4.0, Universalamateur) · Icons: <a href="https://icons.getbootstrap.com/">Bootstrap Icons</a></p>
   </footer>
 
-  <!-- Our JavaScript, loaded at the end so the HTML already exists when it runs -->
+  <a class="to-top" href="#intro" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Photo viewer">
+    <div class="lb-stage">
+      <img class="lb-img" src="images/isabella-at-work.jpg" alt="">
+      <div class="lb-spinner" aria-hidden="true"></div>
+    </div>
+    <div class="lb-caption">
+      <p class="lb-count"></p>
+      <h3 class="lb-title">Photo</h3>
+      <div class="lb-desc"></div>
+    </div>
+    <button class="lb-btn lb-close" type="button" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+    <button class="lb-btn lb-next" type="button" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+    <button class="lb-btn lb-info" type="button" aria-label="Show or hide text"><i class="bi bi-info-circle"></i></button>
+  </dialog>
+
   <script src="js/script.js"></script>
 </body>
 
